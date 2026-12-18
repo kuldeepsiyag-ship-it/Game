@@ -1,0 +1,6 @@
+{
+  "name": "Bullseye 60",
+  "description": "A fast-paced 60-second aim-and-click target game with combo multipliers, golden bonus targets, and accuracy tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
